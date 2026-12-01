@@ -35,6 +35,9 @@ Curso Ciência da Computação e busco aprofundar meus conhecimentos em arquitet
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![ng-bootstrap](https://img.shields.io/badge/ng--bootstrap-7952B3?style=flat-square)
+![ngx-bootstrap](https://img.shields.io/badge/ngx--bootstrap-7952B3?style=flat-square)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0891B2?style=flat-square&logo=tailwindcss&logoColor=white)
 
 **Dados, qualidade e entrega**
