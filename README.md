@@ -44,26 +44,30 @@ Curso Ciência da Computação e busco aprofundar meus conhecimentos em arquitet
 
 ![SQL](https://img.shields.io/badge/SQL-475569?style=flat-square)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-B91C1C?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![xUnit](https://img.shields.io/badge/xUnit-475569?style=flat-square)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 ## Engenharia de software
 
 - **Arquitetura e qualidade:** SOLID, Clean Code, padrões de projeto e separação de responsabilidades.
-- **Confiabilidade:** testes automatizados, revisão de código e refatoração.
+- **Confiabilidade:** testes automatizados (unitários, integração, arquitetura e E2E), revisão de código e refatoração.
 - **Desenvolvimento assistido por IA:** utilização de ferramentas e agentes para apoiar análise, implementação e documentação técnica.
 - **Colaboração:** Scrum, Kanban e compartilhamento de conhecimento.
 
 ## Projeto em destaque
 
-### [C#ASH — Controle financeiro pessoal](https://github.com/maicongaldino/csharp-cash)
+### [C#ASH — Controle financeiro pessoal](https://github.com/maicongaldino/csharp-cash) · [Acessar app](https://csharpcash.com.br/)
 
-Aplicação web para organização de finanças pessoais, com registro de transações, controle de gastos fixos, cartões, indicadores e planejamento financeiro.
+Aplicação full-stack de finanças pessoais em produção, com controle de transações, gastos fixos, cartões, metas, simuladores gratuitos, sincronização em tempo real, login com Google (OAuth 2.0/PKCE), CAPTCHA adaptativo, modo de privacidade e experiência mobile nativa via PWA.
 
-`Angular` · `TypeScript` · `Signals` · `Tailwind CSS` · `IndexedDB` · `PWA`
+`.NET 10` · `ASP.NET Core` · `EF Core` · `PostgreSQL (RLS)` · `SignalR` · `Angular 22` · `TypeScript` · `Tailwind CSS` · `Cloudflare Workers` · `PWA` · `Playwright`
 
-Projeto pessoal em evolução, desenvolvido com foco em usabilidade, organização do código e persistência local de dados.
+Projeto pessoal em produção, desenvolvido com arquitetura limpa, CI/CD completo com homologação automatizada, acessibilidade WCAG 2.2 AA e testes E2E multi-navegador (Chrome, Android e Safari iOS).
 
 ## Aprendizado contínuo
 
